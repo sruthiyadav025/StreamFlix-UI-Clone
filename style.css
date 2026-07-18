@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#000;
+    color:white;
+}
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    position:absolute;
+    width:100%;
+    z-index:100;
+}
+
+.logo{
+    color:red;
+    font-size:40px;
+    font-weight:bold;
+}
+
+.signin{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+    url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.overlay{
+    max-width:700px;
+}
+
+.overlay h1{
+    font-size:60px;
+    margin-bottom:20px;
+}
+
+.overlay h3{
+    font-size:28px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    font-size:20px;
+    margin-bottom:25px;
+}
+
+.email-box{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.email-box input{
+    padding:15px;
+    width:350px;
+    border:none;
+    border-radius:5px;
+    font-size:16px;
+}
+
+.email-box button{
+    background:red;
+    color:white;
+    border:none;
+    padding:15px 25px;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.features{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 30px;
+    flex-wrap:wrap;
+    background:#111;
+}
+
+.feature-card{
+    background:#222;
+    width:300px;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.feature-card h2{
+    margin-bottom:15px;
+}
+
+.feature-card p{
+    color:#ccc;
+}
